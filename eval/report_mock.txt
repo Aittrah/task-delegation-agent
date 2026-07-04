@@ -1,0 +1,6 @@
+Backend:            mock-planner
+Scenarios:          12
+Plan validity:      12/12 = 100.0%
+Tool precision:     100.0%
+Tool recall:        100.0%
+Execution success:  12/12 = 100.0%
